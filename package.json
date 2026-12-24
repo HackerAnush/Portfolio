@@ -5,9 +5,9 @@
   "version": "2.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --open /anush-universe-2.html",
+    "dev": "vite --config anush-vite.config.js",
     "build": "vite build --config anush-vite.config.js",
-    "preview": "vite preview"
+    "preview": "vite preview --config anush-vite.config.js"
   },
   "dependencies": {
     "three": "^0.180.0"

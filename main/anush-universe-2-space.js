@@ -37,6 +37,7 @@ if (!container) {
   // TEXTURE LOADER
   // ========================================
 
+  const baseUrl = import.meta.env.BASE_URL;
   const textureLoader = new THREE.TextureLoader();
   const textureCache = new Map();
 
@@ -142,7 +143,7 @@ if (!container) {
   const earth = new THREE.Mesh(
     new THREE.SphereGeometry(8.2, 64, 48),
     new THREE.MeshStandardMaterial({
-      map: loadTexture('/textures/earth.jpg'),
+      map: loadTexture(`${baseUrl}textures/earth.jpg`),
       roughness: .92,
       metalness: 0
     })
@@ -275,7 +276,7 @@ if (!container) {
       kicker: 'DESTINATION / 01',
       text: 'The person behind this universe: a Computer Science student learning by building and exploring creative technology.',
       href: '#about',
-      texture: '/textures/mars.jpg',
+      texture: `${baseUrl}textures/mars.jpg`,
       color: 0xc18b62,
       position: [-7.1, 1.7, -3.5],
       size: 1.05
@@ -285,7 +286,7 @@ if (!container) {
       kicker: 'DESTINATION / 02',
       text: 'Experiments in 3D web development, programming practice and front-end design.',
       href: '#projects',
-      texture: '/textures/earth.jpg',
+      texture: `${baseUrl}textures/earth.jpg`,
       color: 0x6aaacb,
       position: [-3.7, 3.5, -6],
       size: 1.2
@@ -295,7 +296,7 @@ if (!container) {
       kicker: 'DESTINATION / 03',
       text: 'A growing toolkit: C/C++, HTML, CSS, JavaScript, Three.js and GitHub.',
       href: '#skills',
-      texture: '/textures/jupiter.jpg',
+      texture: `${baseUrl}textures/jupiter.jpg`,
       color: 0xc89b6e,
       position: [0, 4.5, -7.2],
       size: 1.42
@@ -305,7 +306,7 @@ if (!container) {
       kicker: 'DESTINATION / 04',
       text: 'The academic path so far, from a PCM foundation to B.Tech in Computer Science.',
       href: '#education',
-      texture: '/textures/saturn.jpg',
+      texture: `${baseUrl}textures/saturn.jpg`,
       color: 0xd3bd91,
       position: [4.2, 3.3, -5.9],
       size: 1.18
@@ -315,7 +316,7 @@ if (!container) {
       kicker: 'DESTINATION / 05',
       text: 'Reach out to talk about projects, learning opportunities or interesting ideas.',
       href: '#contact',
-      texture: '/textures/neptune.jpg',
+      texture: `${baseUrl}textures/neptune.jpg`,
       color: 0x6a9ebd,
       position: [7.4, 1.6, -3.4],
       size: 1.02
