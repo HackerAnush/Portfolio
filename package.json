@@ -1,0 +1,18 @@
+
+{
+  "name": "anush-universe-2-standalone",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --open /anush-universe-2.html",
+    "build": "vite build --config anush-vite.config.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "vite": "^7.1.12"
+  }
+}
